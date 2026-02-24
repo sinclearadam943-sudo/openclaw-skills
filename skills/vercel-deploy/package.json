@@ -1,0 +1,14 @@
+{
+  "name": "vercel-deploy",
+  "version": "1.0.0",
+  "description": "自动提交到 GitHub 并部署到 Vercel 的工具",
+  "main": "deploy.js",
+  "scripts": {
+    "deploy": "node deploy.js",
+    "check-deploy": "node check-deploy.js"
+  },
+  "keywords": ["deploy", "vercel", "github"],
+  "author": "OpenClaw",
+  "license": "ISC",
+  "type": "commonjs"
+}
